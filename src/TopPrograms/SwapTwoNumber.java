@@ -11,7 +11,7 @@ public class SwapTwoNumber {
 		b=a-b; // 10
 		a=a-b; //10
 		
-		System.out.println("after swap numbers "+a + ", "+b);
+		System.out.println("after swap number "+a + ", "+b);
 		
 		
 	}
