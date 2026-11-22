@@ -7,8 +7,7 @@ public class MultiEnvironmentValidation {
 		String env = "PROD";
 		boolean isSmokeSuite = true;
 		boolean isWeekend = false;
-		
-//		Rules:
+//		    Rules:
 //			Smoke suite can run in any environment.
 //			Regression suite cannot run in PROD.
 //			No execution allowed on weekends.
